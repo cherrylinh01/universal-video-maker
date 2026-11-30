@@ -1,0 +1,100 @@
+{
+ "meta": {
+  "preset": "vox-explainer",
+  "aspect": "16:9",
+  "fps": 30,
+  "title": "Vì sao biển Đông quan trọng"
+ },
+ "source": "edge-tts",
+ "rate": "-4%",
+ "voices": {
+  "vi": "vi-VN-NamMinhNeural"
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "text": "Mỗi năm, hàng nghìn con tàu đi qua vùng biển này, mang theo hàng hóa của cả thế giới.",
+   "lang": "vi",
+   "visual": {
+    "kind": "collage",
+    "title": "Một tuyến đường huyết mạch",
+    "photos": [
+     {
+      "src": "images/photo1.jpg",
+      "x": 28,
+      "y": 58,
+      "w": 26,
+      "rot": -4,
+      "caption": "Cảng biển",
+      "key": "tàu"
+     },
+     {
+      "src": "images/photo2.jpg",
+      "x": 56,
+      "y": 52,
+      "w": 26,
+      "rot": 3,
+      "caption": "Tàu container",
+      "key": "hàng"
+     },
+     {
+      "src": "images/photo3.jpg",
+      "x": 78,
+      "y": 64,
+      "w": 22,
+      "rot": -2,
+      "caption": "Thế giới"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s2",
+   "text": "Hãy nhìn bản đồ: tuyến đường đi từ vùng phía tây sang phía đông, qua eo biển hẹp ở giữa.",
+   "lang": "vi",
+   "visual": {
+    "kind": "map",
+    "title": "Nhìn trên bản đồ",
+    "image": "images/map_sample.png",
+    "imageRatio": 1.6,
+    "highlights": [
+     {
+      "shape": "circle",
+      "x": 0.62,
+      "y": 0.66,
+      "w": 0.2,
+      "h": 0.2,
+      "label": "Eo biển",
+      "key": "eo"
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       0.15,
+       0.7
+      ],
+      "to": [
+       0.82,
+       0.25
+      ],
+      "label": "Tuyến chính",
+      "key": "tuyến"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s3",
+   "text": "Gần ba mươi phần trăm thương mại toàn cầu đi qua đây mỗi năm.",
+   "lang": "vi",
+   "visual": {
+    "kind": "stat",
+    "value": "~30%",
+    "label": "thương mại toàn cầu",
+    "sub": "đi qua mỗi năm",
+    "image": "images/photo2.jpg"
+   }
+  }
+ ]
+}

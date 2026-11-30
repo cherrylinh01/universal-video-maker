@@ -1,0 +1,18 @@
+{
+  "meta": {"preset": "saas-tech", "aspect": "9:16", "fps": 30, "title": "Nova Analytics", "subtitles": true, "autoSfx": true},
+  "source": "edge-tts", "rate": "-2%",
+  "voices": {"en": "en-US-AndrewNeural", "vi": "vi-VN-NamMinhNeural"},
+  "scenes": [
+    {"id": "s1", "text": "Meet Nova, the analytics dashboard that turns raw data into decisions.", "lang": "en",
+     "visual": {"kind": "hero", "badge": "NEW", "icon": "Rocket", "title": "Nova Analytics", "sub": "Data into decisions"}},
+    {"id": "s2", "text": "Track every metric in one place, get smart alerts instantly, and share reports with your team.", "lang": "en",
+     "visual": {"kind": "features", "title": "Why Nova", "focus": {"card": 1}, "cards": [
+       {"icon": "LayoutDashboard", "title": "One dashboard", "text": "All metrics together", "key": "metric"},
+       {"icon": "Bell", "title": "Smart alerts", "text": "Know before it matters", "key": "alerts"},
+       {"icon": "Share2", "title": "Share reports", "text": "One click for your team", "key": "share"}]}},
+    {"id": "s3", "text": "Teams using Nova grow revenue by a hundred and twenty percent in the first year.", "lang": "en",
+     "visual": {"kind": "stat", "label": "Average revenue growth", "value": 120, "suffix": "%", "bars": [20, 28, 40, 55, 78, 100], "sub": "in the first year"}},
+    {"id": "s4", "text": "Connect your data, pick a template, and press start. It takes less than a minute.", "lang": "en",
+     "visual": {"kind": "ui", "title": "Nova", "button": "Start free", "rows": [{"icon": "Database", "text": "Connect data"}, {"icon": "LayoutTemplate", "text": "Pick template"}, {"icon": "Zap", "text": "Go live"}]}}
+  ]
+}

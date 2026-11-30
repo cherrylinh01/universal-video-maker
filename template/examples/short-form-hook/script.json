@@ -1,0 +1,4 @@
+{"meta":{"preset":"short-form-hook","aspect":"9:16","fps":30,"autoSfx":true},"source":"edge-tts","rate":"+6%","gap":0.15,"lead":0.15,"tail":0.25,"voices":{"vi":"vi-VN-HoaiMyNeural"},
+ "scenes":[
+ {"id":"s1","text":"Bạn đang học tiếng Anh sai cách mà không biết đấy! Có ba lỗi mà ai cũng mắc phải.","lang":"vi","visual":{"hook":"3 LỖI HỌC TIẾNG ANH","bg":"grad:0","chunk":3}},
+ {"id":"s2","text":"Một, chỉ học từ vựng riêng lẻ. Hai, không bao giờ nói thành tiếng. Ba, bỏ cuộc sau hai tuần.","lang":"vi","visual":{"bg":"grad:1","chunk":3,"tone":"#7CFFB2"}}]}

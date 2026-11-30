@@ -1,0 +1,5 @@
+{"meta":{"preset":"kinetic-typography","aspect":"9:16","fps":30,"bpm":120,"subtitles":false,"autoSfx":true},"source":"edge-tts","rate":"+4%","gap":0.2,"lead":0.2,"tail":0.3,"voices":{"en":"en-US-GuyNeural"},
+ "scenes":[
+ {"id":"s1","text":"Stop waiting for the perfect moment.","lang":"en","visual":{"emphasis":["Stop","perfect"]}},
+ {"id":"s2","text":"Start small. Start messy. Start today.","lang":"en","visual":{"emphasis":["today"],"pair":1}},
+ {"id":"s3","text":"Momentum beats motivation every single time.","lang":"en","visual":{"emphasis":["Momentum","motivation"],"pair":2}}]}

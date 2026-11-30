@@ -1,0 +1,698 @@
+{
+ "lines": [
+  {
+   "who": "Anna",
+   "en": "Hello, Ben! What is your favorite fruit?",
+   "vi": "Xin chào Ben! Trái cây bạn thích nhất là gì?",
+   "dur": 3.816,
+   "ev": [
+    [
+     "Hello",
+     0.129791,
+     0.635124
+    ],
+    [
+     "Ben",
+     0.901083,
+     1.299999
+    ],
+    [
+     "What",
+     1.702125,
+     1.928208
+    ],
+    [
+     "is",
+     1.9415,
+     2.074458
+    ],
+    [
+     "your",
+     2.08775,
+     2.234041
+    ],
+    [
+     "favorite",
+     2.247333,
+     2.819124
+    ],
+    [
+     "fruit",
+     2.832458,
+     3.430874
+    ]
+   ],
+   "tdur": 3.72,
+   "shots": [
+    {
+     "w": 0,
+     "v": "solo",
+     "fruit": "basket",
+     "bg": "class",
+     "pose": "wave",
+     "word": "fruit"
+    },
+    {
+     "w": 2,
+     "v": "duo",
+     "fruit": "basket",
+     "bg": "shelf",
+     "fx": "sparks"
+    }
+   ]
+  },
+  {
+   "who": "Ben",
+   "en": "Hi, Anna! I like mangoes. They are sweet and yellow.",
+   "vi": "Chào Anna! Mình thích xoài. Xoài ngọt và có màu vàng.",
+   "dur": 6.504,
+   "ev": [
+    [
+     "Hi",
+     0.1,
+     0.472333
+    ],
+    [
+     "Anna",
+     0.725,
+     1.190416
+    ],
+    [
+     "I",
+     2.111166,
+     2.257457
+    ],
+    [
+     "like",
+     2.27075,
+     2.589916
+    ],
+    [
+     "mangoes",
+     2.603208,
+     3.361166
+    ],
+    [
+     "They",
+     4.278708,
+     4.504791
+    ],
+    [
+     "are",
+     4.518083,
+     4.557958
+    ],
+    [
+     "sweet",
+     4.571291,
+     4.983541
+    ],
+    [
+     "and",
+     4.996791,
+     5.103166
+    ],
+    [
+     "yellow",
+     5.1165,
+     5.581916
+    ]
+   ],
+   "tdur": 5.856,
+   "shots": [
+    {
+     "w": 0,
+     "v": "solo",
+     "fruit": "basket",
+     "bg": "class",
+     "pose": "wave",
+     "word": "fruit"
+    },
+    {
+     "w": 2,
+     "v": "duo",
+     "fruit": "mango",
+     "bg": "class",
+     "pose": "point",
+     "word": "mango"
+    },
+    {
+     "w": 5,
+     "v": "fruit",
+     "fruit": "mango",
+     "bg": "plain",
+     "tags": [
+      {
+       "text": "sweet",
+       "w": 7,
+       "side": "L"
+      },
+      {
+       "text": "yellow",
+       "w": 9,
+       "side": "R"
+      }
+     ],
+     "fx": "sparks"
+    }
+   ]
+  },
+  {
+   "who": "Anna",
+   "en": "Mangoes are delicious! I love strawberries. They are red and juicy.",
+   "vi": "Xoài ngon lắm! Mình thích dâu tây. Dâu tây màu đỏ và mọng nước.",
+   "dur": 5.712,
+   "ev": [
+    [
+     "Mangoes",
+     0.1165,
+     0.781375
+    ],
+    [
+     "are",
+     0.794666,
+     0.914332
+    ],
+    [
+     "delicious",
+     0.927666,
+     1.725541
+    ],
+    [
+     "I",
+     2.114375,
+     2.22075
+    ],
+    [
+     "love",
+     2.234041,
+     2.526582
+    ],
+    [
+     "strawberries",
+     2.539875,
+     3.457416
+    ],
+    [
+     "They",
+     3.882958,
+     4.055833
+    ],
+    [
+     "are",
+     4.069166,
+     4.135666
+    ],
+    [
+     "red",
+     4.148916,
+     4.521249
+    ],
+    [
+     "and",
+     4.534583,
+     4.707458
+    ],
+    [
+     "juicy",
+     4.72075,
+     5.319166
+    ]
+   ],
+   "tdur": 5.592,
+   "shots": [
+    {
+     "w": 0,
+     "v": "solo",
+     "fruit": "mango",
+     "bg": "plain",
+     "fx": "sparks"
+    },
+    {
+     "w": 3,
+     "v": "duo",
+     "fruit": "strawberry",
+     "bg": "class",
+     "pose": "point",
+     "word": "strawberry"
+    },
+    {
+     "w": 6,
+     "v": "fruit",
+     "fruit": "strawberry",
+     "bg": "plain",
+     "tags": [
+      {
+       "text": "red",
+       "w": 8,
+       "side": "L"
+      },
+      {
+       "text": "juicy",
+       "w": 10,
+       "side": "R"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "Ben",
+   "en": "Nice choice! Do you like bananas too?",
+   "vi": "Lựa chọn hay đấy! Bạn cũng thích chuối chứ?",
+   "dur": 4.464,
+   "ev": [
+    [
+     "Nice",
+     0.1,
+     0.552125
+    ],
+    [
+     "choice",
+     0.565416,
+     1.190416
+    ],
+    [
+     "Do",
+     2.111166,
+     2.257457
+    ],
+    [
+     "you",
+     2.27075,
+     2.390416
+    ],
+    [
+     "like",
+     2.403708,
+     2.616458
+    ],
+    [
+     "bananas",
+     2.629791,
+     3.081916
+    ],
+    [
+     "too",
+     3.095208,
+     3.534041
+    ]
+   ],
+   "tdur": 3.816,
+   "shots": [
+    {
+     "w": 0,
+     "v": "solo",
+     "fruit": "mango",
+     "bg": "plain",
+     "fx": "hearts"
+    },
+    {
+     "w": 2,
+     "v": "duo",
+     "fruit": "banana",
+     "bg": "class",
+     "word": "banana"
+    }
+   ]
+  },
+  {
+   "who": "Anna",
+   "en": "Yes, I do. Bananas are soft and good for energy.",
+   "vi": "Có, mình thích. Chuối mềm và tốt cho năng lượng.",
+   "dur": 4.68,
+   "ev": [
+    [
+     "Yes",
+     0.101583,
+     0.633499
+    ],
+    [
+     "I",
+     0.832958,
+     0.926041
+    ],
+    [
+     "do",
+     0.939375,
+     1.431416
+    ],
+    [
+     "Bananas",
+     1.861708,
+     2.433499
+    ],
+    [
+     "are",
+     2.446791,
+     2.513291
+    ],
+    [
+     "soft",
+     2.526583,
+     3.085083
+    ],
+    [
+     "and",
+     3.098416,
+     3.244707
+    ],
+    [
+     "good",
+     3.257958,
+     3.523916
+    ],
+    [
+     "for",
+     3.53725,
+     3.683541
+    ],
+    [
+     "energy",
+     3.696791,
+     4.281916
+    ]
+   ],
+   "tdur": 4.56,
+   "shots": [
+    {
+     "w": 0,
+     "v": "solo",
+     "fruit": "banana",
+     "bg": "shelf",
+     "pose": "point"
+    },
+    {
+     "w": 3,
+     "v": "fruit",
+     "fruit": "banana",
+     "bg": "plain",
+     "tags": [
+      {
+       "text": "soft",
+       "w": 5,
+       "side": "L"
+      },
+      {
+       "text": "energy",
+       "w": 9,
+       "side": "R"
+      }
+     ],
+     "fx": "bolt"
+    }
+   ]
+  },
+  {
+   "who": "Ben",
+   "en": "Me too! Fruit is healthy and tasty.",
+   "vi": "Mình cũng vậy! Trái cây tốt cho sức khỏe và rất ngon.",
+   "dur": 4.392,
+   "ev": [
+    [
+     "Me",
+     0.1,
+     0.339375
+    ],
+    [
+     "too",
+     0.352666,
+     0.804791
+    ],
+    [
+     "Fruit",
+     1.725541,
+     2.164374
+    ],
+    [
+     "is",
+     2.177666,
+     2.337249
+    ],
+    [
+     "healthy",
+     2.350541,
+     2.802666
+    ],
+    [
+     "and",
+     2.815958,
+     2.935624
+    ],
+    [
+     "tasty",
+     2.948916,
+     3.454249
+    ]
+   ],
+   "tdur": 3.744,
+   "shots": [
+    {
+     "w": 0,
+     "v": "solo",
+     "fruit": "basket",
+     "bg": "class",
+     "fx": "hearts",
+     "word": "fruit"
+    },
+    {
+     "w": 2,
+     "v": "fruit",
+     "fruit": "basket",
+     "bg": "plain",
+     "tags": [
+      {
+       "text": "healthy",
+       "w": 4,
+       "side": "L"
+      },
+      {
+       "text": "tasty",
+       "w": 6,
+       "side": "R"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "Anna",
+   "en": "Let's eat some fruit together!",
+   "vi": "Cùng ăn trái cây nhé!",
+   "dur": 2.16,
+   "ev": [
+    [
+     "Let's",
+     0.103208,
+     0.435666
+    ],
+    [
+     "eat",
+     0.448916,
+     0.701582
+    ],
+    [
+     "some",
+     0.714875,
+     0.927625
+    ],
+    [
+     "fruit",
+     0.940958,
+     1.313291
+    ],
+    [
+     "together",
+     1.326583,
+     1.858499
+    ]
+   ],
+   "tdur": 2.136,
+   "shots": [
+    {
+     "w": 0,
+     "v": "duo",
+     "fruit": "watermelon",
+     "bg": "class",
+     "fx": "sparks",
+     "word": "watermelon"
+    }
+   ]
+  },
+  {
+   "who": "Ben",
+   "en": "Great idea!",
+   "vi": "Ý hay đấy!",
+   "dur": 2.088,
+   "ev": [
+    [
+     "Great",
+     0.1,
+     0.552125
+    ],
+    [
+     "idea",
+     0.565416,
+     1.150541
+    ]
+   ],
+   "tdur": 1.44,
+   "shots": [
+    {
+     "w": 0,
+     "v": "duo",
+     "fruit": "basket",
+     "bg": "plain",
+     "fx": "hearts"
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "who": "Anna",
+   "en": "a mango",
+   "vi": "xoài",
+   "key": "mango",
+   "tdur": 1.248,
+   "ev": [
+    [
+     "a",
+     0.1165,
+     0.222875
+    ],
+    [
+     "mango",
+     0.236166,
+     0.940957
+    ]
+   ]
+  },
+  {
+   "who": "Ben",
+   "en": "a strawberry",
+   "vi": "dâu tây",
+   "key": "strawberry",
+   "tdur": 1.2,
+   "ev": [
+    [
+     "a",
+     0.1,
+     0.232958
+    ],
+    [
+     "strawberry",
+     0.246291,
+     0.884582
+    ]
+   ]
+  },
+  {
+   "who": "Anna",
+   "en": "a banana",
+   "vi": "chuối",
+   "key": "banana",
+   "tdur": 1.248,
+   "ev": [
+    [
+     "a",
+     0.1165,
+     0.236166
+    ],
+    [
+     "banana",
+     0.249458,
+     0.940958
+    ]
+   ]
+  },
+  {
+   "who": "Ben",
+   "en": "an apple",
+   "vi": "táo",
+   "key": "apple",
+   "tdur": 1.056,
+   "ev": [
+    [
+     "an",
+     0.1,
+     0.31275
+    ],
+    [
+     "apple",
+     0.326083,
+     0.751624
+    ]
+   ]
+  },
+  {
+   "who": "Anna",
+   "en": "an orange",
+   "vi": "cam",
+   "key": "orange",
+   "tdur": 1.296,
+   "ev": [
+    [
+     "an",
+     0.1165,
+     0.302666
+    ],
+    [
+     "orange",
+     0.315958,
+     0.994166
+    ]
+   ]
+  },
+  {
+   "who": "Ben",
+   "en": "a grape",
+   "vi": "nho",
+   "key": "grape",
+   "tdur": 1.032,
+   "ev": [
+    [
+     "a",
+     0.1,
+     0.246291
+    ],
+    [
+     "grape",
+     0.259583,
+     0.724999
+    ]
+   ]
+  },
+  {
+   "who": "Anna",
+   "en": "a watermelon",
+   "vi": "dưa hấu",
+   "key": "watermelon",
+   "tdur": 1.512,
+   "ev": [
+    [
+     "a",
+     0.143083,
+     0.209583
+    ],
+    [
+     "watermelon",
+     0.222875,
+     1.193625
+    ]
+   ]
+  }
+ ],
+ "cast": {
+  "Anna": "girl",
+  "Ben": "boy"
+ },
+ "meta": {
+  "label": "ENGLISH CONVERSATION",
+  "title": "What Is Your Favorite Fruit?",
+  "sub": "Hội thoại tiếng Anh đơn giản",
+  "endTitle": "Practice with a friend today!",
+  "endSub": "Hãy luyện tập cùng bạn hôm nay!",
+  "vocabTitle": "Fruit words"
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "meta": {
+  "preset": "stickman-2d",
+  "aspect": "16:9",
+  "fps": 30,
+  "title": "Trọng lực là gì",
+  "subtitles": true
+ },
+ "source": "edge-tts",
+ "rate": "-4%",
+ "voices": {
+  "vi": "vi-VN-HoaiMyNeural",
+  "en": "en-US-GuyNeural"
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "speaker": "An",
+   "text": "Này Bình, tại sao quả táo lại rơi xuống đất mà không bay lên trời?",
+   "lang": "vi",
+   "visual": {
+    "bg": "plain",
+    "title": "Trọng lực là gì?",
+    "actors": [
+     {
+      "who": "An",
+      "name": "An",
+      "x": 30,
+      "pose": [
+       {
+        "at": 0,
+        "pose": "stand"
+       },
+       {
+        "at": 1.2,
+        "pose": "point"
+       }
+      ],
+      "color": "#1D4ED8",
+      "accessory": "cap"
+     },
+     {
+      "who": "Bình",
+      "name": "Bình",
+      "x": 70,
+      "pose": "think",
+      "color": "#B91C1C",
+      "accessory": "glasses",
+      "flip": true
+     }
+    ],
+    "items": [
+     {
+      "icon": "Apple",
+      "x": 50,
+      "y": 34,
+      "size": 110,
+      "color": "#DC2626",
+      "key": "táo"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s2",
+   "speaker": "Bình",
+   "say": [
+    {
+     "lang": "vi",
+     "text": "Vì Trái Đất kéo mọi vật về phía nó. Người ta gọi đó là"
+    },
+    {
+     "lang": "en",
+     "text": "gravity."
+    }
+   ],
+   "visual": {
+    "bg": "grid",
+    "actors": [
+     {
+      "who": "An",
+      "name": "An",
+      "x": 30,
+      "pose": "shrug",
+      "color": "#1D4ED8",
+      "accessory": "cap"
+     },
+     {
+      "who": "Bình",
+      "name": "Bình",
+      "x": 70,
+      "pose": [
+       {
+        "at": 0,
+        "pose": "explain"
+       },
+       {
+        "at": 2.5,
+        "pose": "pointup"
+       }
+      ],
+      "color": "#B91C1C",
+      "accessory": "glasses",
+      "flip": true
+     }
+    ],
+    "items": [
+     {
+      "icon": "Globe",
+      "x": 50,
+      "y": 40,
+      "size": 150,
+      "label": "Trái Đất"
+     },
+     {
+      "icon": "ArrowDown",
+      "x": 50,
+      "y": 62,
+      "size": 90,
+      "color": "#DC2626"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s3",
+   "speaker": "An",
+   "text": "Ồ, hiểu rồi! Cảm ơn bạn nhé!",
+   "lang": "vi",
+   "visual": {
+    "bg": "plain",
+    "actors": [
+     {
+      "who": "An",
+      "name": "An",
+      "x": 35,
+      "pose": "happy",
+      "color": "#1D4ED8",
+      "accessory": "cap",
+      "bubble": "Hiểu rồi!"
+     },
+     {
+      "who": "Bình",
+      "name": "Bình",
+      "x": 68,
+      "pose": "wave",
+      "color": "#B91C1C",
+      "accessory": "glasses",
+      "flip": true
+     }
+    ]
+   }
+  }
+ ]
+}

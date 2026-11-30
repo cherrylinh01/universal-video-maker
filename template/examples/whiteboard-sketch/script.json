@@ -1,0 +1,5 @@
+{"meta":{"preset":"whiteboard-sketch","aspect":"16:9","fps":30,"autoSfx":true},"source":"edge-tts","rate":"-4%","voices":{"vi":"vi-VN-HoaiMyNeural"},
+ "scenes":[
+ {"id":"s1","text":"Tóm tắt sách: Thói quen nguyên tử.","lang":"vi","visual":{"kind":"title","title":"Thói quen nguyên tử","sub":"Tóm tắt trong 1 phút"}},
+ {"id":"s2","text":"Cuốn sách có bốn ý chính: làm cho nó rõ ràng, hấp dẫn, dễ dàng và thỏa mãn.","lang":"vi","visual":{"kind":"mindmap","center":{"text":"Thói quen tốt"},"nodes":[{"text":"Rõ ràng","icon":"Eye","key":"rõ"},{"text":"Hấp dẫn","icon":"Heart","key":"hấp"},{"text":"Dễ dàng","icon":"Feather","key":"dễ"},{"text":"Thỏa mãn","icon":"Smile","key":"thỏa"}]}},
+ {"id":"s3","text":"Quy trình rất đơn giản: tín hiệu, rồi thèm muốn, rồi hành động, và cuối cùng là phần thưởng.","lang":"vi","visual":{"kind":"flow","title":"Vòng lặp thói quen","steps":[{"text":"Tín hiệu","icon":"Bell","key":"tín"},{"text":"Thèm muốn","icon":"Flame","key":"thèm"},{"text":"Hành động","icon":"Play","key":"hành"},{"text":"Phần thưởng","icon":"Gift","key":"thưởng"}]}}]}

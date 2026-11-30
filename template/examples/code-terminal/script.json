@@ -1,0 +1,4 @@
+{"meta":{"preset":"code-terminal","aspect":"16:9","fps":30,"autoSfx":true},"source":"edge-tts","rate":"-3%","respell":{"npm":"en pi em","git":"ghít"},"voices":{"vi":"vi-VN-NamMinhNeural"},
+ "scenes":[
+ {"id":"s1","text":"Đầu tiên, mở terminal và cài thư viện bằng lệnh npm install.","lang":"vi","visual":{"kind":"terminal","title":"Terminal","lines":[{"type":"cmd","text":"npm install remotion --save"},{"type":"out","text":"added 148 packages in 12s","color":"#3FB950"},{"type":"cmd","text":"git status"},{"type":"out","text":"On branch main — nothing to commit"}]}},
+ {"id":"s2","text":"Tiếp theo, viết hàm này. Chú ý dòng ba, đây là chỗ bạn truyền vào tham số.","lang":"vi","visual":{"kind":"code","file":"app.py","lang":"py","code":"# tính tổng hai số\ndef add(a, b):\n    return a + b\n\nresult = add(2, 3)\nprint(result)  # 5\n","highlight":{"lines":[2,3]}}}]}

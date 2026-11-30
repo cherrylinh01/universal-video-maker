@@ -1,0 +1,20 @@
+{
+  "meta": {"preset": "educational-clean", "aspect": "16:9", "fps": 30, "title": "Dùng AI soạn đề cương", "subtitles": true},
+  "source": "edge-tts", "rate": "-4%",
+  "voices": {"vi": "vi-VN-HoaiMyNeural", "en": "en-US-AriaNeural"},
+  "respell": {"ChatGPT": "chát gi pi ti", "AI": "ây ai"},
+  "scenes": [
+    {"id": "s1", "text": "Hôm nay, chúng ta học cách dùng AI để soạn đề cương bài giảng.", "lang": "vi",
+     "visual": {"kind": "title", "title": "Soạn đề cương bằng AI", "sub": "Hướng dẫn từng bước"}},
+    {"id": "s2", "text": "Bước một. Mở công cụ AI và nêu rõ vai trò của bạn, môn học, và lớp.", "lang": "vi",
+     "visual": {"kind": "steps", "step": 1, "title": "Mở công cụ và nêu vai trò",
+       "bullets": ["Mở trang công cụ AI", {"text": "Ghi rõ môn học và lớp", "key": "môn"}, "Nêu mục tiêu bài học"],
+       "image": "images/sample_ui.png", "imageRatio": 1.6, "highlight": {"x": 0.2, "y": 0.28, "w": 0.6, "h": 0.1}}},
+    {"id": "s3", "say": [{"lang": "vi", "text": "Bước hai. Dán yêu cầu vào khung chat, rồi nhấn gửi."}, {"lang": "en", "text": "Press send."}],
+     "visual": {"kind": "steps", "step": 2, "title": "Dán yêu cầu và gửi",
+       "bullets": ["Dán yêu cầu vào khung chat", "Kiểm tra lại nội dung", "Nhấn nút gửi"],
+       "image": "images/sample_ui.png", "highlight": {"x": 0.7, "y": 0.84, "w": 0.25, "h": 0.1}}},
+    {"id": "s4", "text": "Tóm lại: nêu rõ vai trò, dán yêu cầu, kiểm tra kết quả rồi chỉnh sửa.", "lang": "vi",
+     "visual": {"kind": "summary", "title": "Ghi nhớ", "bullets": ["Nêu rõ vai trò và mục tiêu", "Dán yêu cầu và gửi", "Kiểm tra, chỉnh sửa kết quả"]}}
+  ]
+}

@@ -1,0 +1,5 @@
+{"meta":{"preset":"educational-clean","aspect":"16:9","fps":30,"autoSfx":true},"source":"edge-tts","rate":"-3%","respell":{"npm":"en pi em"},"voices":{"vi":"vi-VN-HoaiMyNeural"},
+ "scenes":[
+ {"id":"s1","text":"Bài học hôm nay: cài đặt và chạy dự án đầu tiên.","lang":"vi","visual":{"kind":"title","title":"Cài đặt dự án đầu tiên","sub":"Educational + Code"}},
+ {"id":"s2","preset":"code-terminal","text":"Mở terminal và gõ lệnh npm install để cài các gói cần thiết.","lang":"vi","visual":{"kind":"terminal","lines":[{"type":"cmd","text":"npm install"},{"type":"out","text":"added 148 packages","color":"#3FB950"}]}},
+ {"id":"s3","text":"Ghi nhớ: luôn kiểm tra thông báo cuối cùng trước khi sang bước tiếp theo.","lang":"vi","visual":{"kind":"summary","title":"Ghi nhớ","bullets":["Cài gói bằng lệnh","Đọc thông báo kết quả","Chỉ sang bước sau khi thành công"]}}]}

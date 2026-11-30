@@ -1,0 +1,213 @@
+{
+ "fps": 30,
+ "voice": "vi-VN-NamMinhNeural",
+ "scenes": [
+  {
+   "id": 1,
+   "title": "BÍ QUYẾT VIẾT CÂU LỆNH (PROMPT) HIỆU QUẢ",
+   "audio": 13.416,
+   "duration": 14.016,
+   "frames": 420,
+   "subs": [
+    {
+     "text": "Kính chào quý thầy cô! Khi sử dụng các công cụ trí tuệ nhân tạo trong dạy học,",
+     "start": 0.0,
+     "end": 5.422
+    },
+    {
+     "text": "có bao giờ thầy cô thấy kết quả chưa đúng ý mình chưa?",
+     "start": 5.422,
+     "end": 9.176
+    },
+    {
+     "text": "Bí quyết nằm ở cách đặt câu lệnh, hay còn gọi là viết Prompt.",
+     "start": 9.176,
+     "end": 13.416
+    }
+   ],
+   "words": 45
+  },
+  {
+   "id": 2,
+   "title": "CÔNG THỨC 3 BƯỚC VIẾT PROMPT ĐƠN GIẢN",
+   "audio": 12.792,
+   "duration": 13.392,
+   "frames": 402,
+   "subs": [
+    {
+     "text": "Thầy cô chỉ cần nhớ một công thức 3 bước rất đơn giản:",
+     "start": 0.0,
+     "end": 3.947
+    },
+    {
+     "text": "Xác định rõ môn học và lớp, nêu yêu cầu cụ thể, và thêm phong cách mong muốn.",
+     "start": 3.947,
+     "end": 9.576
+    },
+    {
+     "text": "Càng rõ ràng, công cụ hỗ trợ càng chính xác.",
+     "start": 9.576,
+     "end": 12.792
+    }
+   ],
+   "words": 41
+  },
+  {
+   "id": 3,
+   "title": "VÍ DỤ 1: SOẠN TRẮC NGHIỆM VỚI QUIZIZZ AI",
+   "audio": 13.08,
+   "duration": 13.68,
+   "frames": 410,
+   "subs": [
+    {
+     "text": "Đầu tiên là với Quizizz AI. Thay vì chỉ gõ tên bài học, thầy cô hãy nhập:",
+     "start": 0.0,
+     "end": 4.947
+    },
+    {
+     "text": "Tạo 10 câu hỏi trắc nghiệm môn Khoa học tự nhiên lớp 7 về quang hợp,",
+     "start": 4.947,
+     "end": 9.556
+    },
+    {
+     "text": "mức độ nhận biết và thông hiểu, kèm giải thích ngắn.",
+     "start": 9.556,
+     "end": 13.08
+    }
+   ],
+   "words": 44
+  },
+  {
+   "id": 4,
+   "title": "VÍ DỤ 2: TẠO TRÒ CHƠI TƯƠNG TÁC BLOOKET",
+   "audio": 14.976,
+   "duration": 15.576,
+   "frames": 467,
+   "subs": [
+    {
+     "text": "Với trò chơi tương tác Blooket, học sinh cần trả lời nhanh để thi đua.",
+     "start": 0.0,
+     "end": 5.114
+    },
+    {
+     "text": "Khi tạo bộ câu hỏi, hãy yêu cầu: Viết câu hỏi dưới 15 từ,",
+     "start": 5.114,
+     "end": 9.278
+    },
+    {
+     "text": "4 đáp án thật ngắn gọn, từ ngữ vui tươi, gần gũi với học sinh trung học cơ sở.",
+     "start": 9.278,
+     "end": 14.976
+    }
+   ],
+   "words": 48
+  },
+  {
+   "id": 5,
+   "title": "VÍ DỤ 3: XÂY DỰNG THƯƠNG HIỆU CÁ NHÂN SỐ",
+   "audio": 13.44,
+   "duration": 14.04,
+   "frames": 421,
+   "subs": [
+    {
+     "text": "Khi xây dựng trang cá nhân chuyên nghiệp trên LinkedIn hoặc mạng xã hội,",
+     "start": 0.0,
+     "end": 4.083
+    },
+    {
+     "text": "thầy cô có thể yêu cầu công cụ viết hỗ trợ:",
+     "start": 4.083,
+     "end": 6.522
+    },
+    {
+     "text": "Viết đoạn giới thiệu bản thân khoảng 5 dòng cho giáo viên Toán cấp 2,",
+     "start": 6.522,
+     "end": 10.434
+    },
+    {
+     "text": "giọng văn chân thành, tâm huyết và chuẩn mực sư phạm.",
+     "start": 10.434,
+     "end": 13.44
+    }
+   ],
+   "words": 51
+  },
+  {
+   "id": 6,
+   "title": "VÍ DỤ 4: TẠO VIDEO BÀI GIẢNG VỚI FLIKI AI",
+   "audio": 13.224,
+   "duration": 13.824,
+   "frames": 415,
+   "subs": [
+    {
+     "text": "Còn để làm video bài giảng ngay trên Fliki, thầy cô chỉ cần mô tả ý tưởng:",
+     "start": 0.0,
+     "end": 4.942
+    },
+    {
+     "text": "Tạo video 1 phút giải thích chu trình nước trong tự nhiên cho học sinh lớp 6,",
+     "start": 4.942,
+     "end": 10.085
+    },
+    {
+     "text": "hình ảnh tươi sáng, lời giảng chậm rãi, dễ nhớ.",
+     "start": 10.085,
+     "end": 13.224
+    }
+   ],
+   "words": 44
+  },
+  {
+   "id": 7,
+   "title": "LƯU Ý QUAN TRỌNG KHI SỬ DỤNG AI",
+   "audio": 12.744,
+   "duration": 13.344,
+   "frames": 400,
+   "subs": [
+    {
+     "text": "Một lưu ý nhỏ:",
+     "start": 0.0,
+     "end": 0.862
+    },
+    {
+     "text": "Thầy cô hoàn toàn có thể viết câu lệnh bằng tiếng Việt tự nhiên như đang trao đổi với đồng nghiệp.",
+     "start": 0.862,
+     "end": 6.895
+    },
+    {
+     "text": "Sau khi công cụ tạo xong,",
+     "start": 6.895,
+     "end": 8.434
+    },
+    {
+     "text": "hãy luôn đọc lại và điều chỉnh cho sát với trình độ học sinh lớp mình.",
+     "start": 8.434,
+     "end": 12.744
+    }
+   ],
+   "words": 47
+  },
+  {
+   "id": 8,
+   "title": "CHÚC QUÝ THẦY CÔ THỰC HÀNH THÀNH CÔNG!",
+   "audio": 10.368,
+   "duration": 10.968,
+   "frames": 329,
+   "subs": [
+    {
+     "text": "Công cụ chỉ là trợ lý, còn sự sáng tạo và tâm huyết vẫn đến từ chính thầy cô.",
+     "start": 0.0,
+     "end": 5.287
+    },
+    {
+     "text": "Chúc quý thầy cô thực hành thành công và có những tiết học thật hứng khởi!",
+     "start": 5.287,
+     "end": 10.368
+    }
+   ],
+   "words": 35
+  }
+ ],
+ "total": 108.84,
+ "totalFrames": 3264
+}

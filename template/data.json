@@ -1,0 +1,3 @@
+{"meta":{"preset":"educational-clean","aspect":"16:9","fps":30,"subtitles":true},"totalSec":3,
+ "scenes":[{"id":"placeholder","start":0,"dur":3,"lead":0.35,"speech":2,"lang":"vi","text":"Chạy build_timing.py để tạo data.json thật","speaker":null,
+  "words":[],"visual":{"kind":"title","title":"Chưa có kịch bản","sub":"chạy scripts/build_timing.py"},"sfx":[]}]}

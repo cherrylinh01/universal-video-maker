@@ -1,0 +1,50 @@
+{
+ "video": "clip.mp4",
+ "durationSec": 20,
+ "cover": true,
+ "title": {
+  "label": "STORY TIME",
+  "text": "The Magic Book",
+  "sub": "Cuốn sách phép thuật",
+  "until": 2.5
+ },
+ "endCard": {
+  "text": "Read a story today!",
+  "sub": "Hãy đọc một câu chuyện hôm nay!",
+  "from": 18.2
+ },
+ "speakers": {
+  "Leo": "#5CC8FF",
+  "Bookmark": "#FFB75C"
+ },
+ "lines": [
+  {
+   "who": "Leo",
+   "en": "Let's find a great story!",
+   "vi": "Cùng tìm một câu chuyện hay nào!",
+   "start": 9.5,
+   "end": 12.8
+  },
+  {
+   "who": "Bookmark",
+   "en": "Look at this magical world, Leo!",
+   "vi": "Nhìn thế giới kỳ diệu này nè, Leo!",
+   "start": 13.2,
+   "end": 15.6
+  },
+  {
+   "who": "Leo",
+   "en": "Wow, it is so beautiful!",
+   "vi": "Ôi, đẹp quá!",
+   "start": 15.8,
+   "end": 17.6
+  },
+  {
+   "who": "Bookmark",
+   "en": "Every page has a brand new adventure!",
+   "vi": "Mỗi trang là một cuộc phiêu lưu mới!",
+   "start": 17.8,
+   "end": 19.9
+  }
+ ]
+}
