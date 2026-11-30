@@ -1,6 +1,6 @@
 ---
 name: universal-video-maker
-description: Sản xuất video cho BẤT KỲ chủ đề và phong cách nào bằng Remotion + FFmpeg + TTS/Whisper. Lõi chung (giọng đọc, đo thời lượng từng câu, đồng bộ frame, xuất 16:9/9:16, vòng phản hồi, commit Git) + 10 preset giao diện — educational-clean, stickman-2d, saas-tech, aroll-broll, vox-explainer (tin tức/bản đồ/lịch sử), kinetic-typography (trích dẫn/trailer theo beat), short-form-hook (TikTok/Reels/Shorts), data-storytelling (biểu đồ/so sánh), code-terminal (lập trình/AI), whiteboard-sketch (tóm tắt sách/đào tạo) — cùng legacy paper-craft và hậu kỳ video 3D AI. Tự ánh xạ từ khoá yêu cầu sang preset, cho phép trộn 2 preset trong một video. Có quy tắc chống "AI slop" (safe zone, icon vector), giọng song ngữ Anh–Việt. LUÔN hỏi 4 thông số và cho duyệt phân cảnh trước khi viết code.
+description: Sản xuất video cho BẤT KỲ chủ đề và phong cách nào bằng Remotion + FFmpeg + TTS/Whisper. Lõi chung (giọng đọc, đo thời lượng từng câu, đồng bộ frame, xuất 16:9/9:16, vòng phản hồi, commit Git) + 10 preset giao diện — educational-clean, stickman-2d, saas-tech, aroll-broll, vox-explainer (tin tức/bản đồ/lịch sử), kinetic-typography (trích dẫn/trailer theo beat), short-form-hook (TikTok/Reels/Shorts), data-storytelling (biểu đồ/so sánh), code-terminal (lập trình/AI), whiteboard-sketch (tóm tắt sách/đào tạo) — cùng educational-classic (hướng dẫn giấy cắt + ảnh chụp màn hình, giống Fliki nhưng sạch, video chèn vào slide), paper-craft (hội thoại tiếng Anh giấy cắt) và hậu kỳ video 3D AI. Tự ánh xạ từ khoá yêu cầu sang preset, cho phép trộn 2 preset trong một video. Có quy tắc chống "AI slop" (safe zone, icon vector), giọng song ngữ Anh–Việt. LUÔN hỏi 4 thông số và cho duyệt phân cảnh trước khi viết code.
 ---
 
 # Universal Video Maker
@@ -43,7 +43,8 @@ Cách làm: đọc yêu cầu, chấm điểm từng preset — **+3** nếu ng�
 | số liệu, biểu đồ, thống kê, báo cáo, so sánh, vs, tăng trưởng, doanh thu | `data-storytelling` | 16:9 |
 | code, lập trình, terminal, lệnh, CLI, API, cài đặt, debug, hướng dẫn AI/dev | `code-terminal` | 16:9 |
 | tóm tắt sách, đào tạo nội bộ, mindmap, sơ đồ tư duy, bảng trắng, onboarding | `whiteboard-sketch` | 16:9 |
-| giấy cắt, trẻ em, hội thoại tiếng Anh (legacy) · Veo/Gemini 3D (legacy) | `paper-craft` · `ai-3d-overlay` | 16:9 |
+| hướng dẫn viết prompt AI cho giáo viên, nhân vật giáo viên + ảnh chụp màn hình công cụ, "giống Fliki nhưng sạch", chèn vào slide | `educational-classic` (legacy, giữ nguyên giao diện skill cũ) | 16:9 |
+| giấy cắt, trẻ em, hội thoại tiếng Anh, từ vựng · Veo/Gemini 3D (legacy) | `paper-craft` · `ai-3d-overlay` | 16:9 |
 
 Thông số kỹ thuật từng preset (bảng màu, font, vùng an toàn, chuyển động, âm thanh) và định dạng `visual`: **`references/styles-presets.md`**.
 
@@ -107,4 +108,5 @@ Commit: `script.json`, `data.json`, `src/`, `public/` (ảnh, giọng, font). Kh
 - `references/workflow.md` — sơ đồ luồng (Mermaid + ASCII), giải thích từng bước, cấu trúc project
 - `references/voices.md`, `references/pitfalls.md` — giọng edge-tts; lỗi cần tránh
 - `references/style-3d-ai.md` — legacy: video 3D do Gemini/Veo (cũng dùng `scripts/last_frame.sh`, `join_clips.sh`, composition `Overlay`)
-- Legacy paper-craft: `template/src/legacy/` (`Fruit`, `Cast`, `Overlay`; `scripts/gen_voice.py`; xem `references/workflow.md`)
+- `references/paper-craft.md` — gộp từ skill cũ: quy trình `educational-classic` (TutorialV2) + `paper-craft` (Fruit) từng bước, đặc tả giao diện, kiểm tra bắt buộc
+- Legacy code: `template/src/legacy/` (`Fruit`, `Cast`, `Overlay`, `TutorialV2`); `scripts/gen_voice.py`, `scripts/enable_tutorial_vi.sh`

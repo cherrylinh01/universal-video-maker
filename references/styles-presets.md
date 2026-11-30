@@ -20,13 +20,16 @@ Vùng an toàn chung (`core/layout.ts`): 16:9 lề 120/80, phụ đề đáy ≈
 | `data-storytelling` | phân tích số liệu/so sánh | số liệu, biểu đồ, thống kê, báo cáo, so sánh, vs, tăng trưởng, doanh thu | 16:9 | bars · line · counter · versus |
 | `code-terminal` | kỹ thuật/lập trình/AI | code, lập trình, terminal, lệnh, CLI, API, cài đặt, debug, hướng dẫn AI/dev | 16:9 | terminal · code |
 | `whiteboard-sketch` | tóm tắt sách/đào tạo nội bộ | tóm tắt sách, đào tạo, mindmap, sơ đồ tư duy, quy trình, bảng trắng, onboarding | 16:9 | title · mindmap · flow |
-| *(legacy)* `paper-craft`, `ai-3d-overlay` | hội thoại giấy cắt cho trẻ em; hậu kỳ clip 3D do AI tạo | giấy cắt, trẻ em, hội thoại tiếng Anh; Veo/Gemini 3D | 16:9 | xem cuối file |
+| `educational-classic` *(từ skill cũ)* | video hướng dẫn giấy cắt có nhân vật + ảnh chụp màn hình công cụ, giữ nguyên giao diện cũ | hướng dẫn viết prompt AI, giáo viên THCS, nhân vật giáo viên, giống Fliki nhưng sạch, chèn vào slide | 16:9 | (TutorialV2) |
+| `paper-craft` *(legacy)* | hội thoại giấy cắt 2 người (tiếng Anh cho trẻ em) | giấy cắt, trẻ em, hội thoại tiếng Anh, từ vựng, Anna/Ben | 16:9 | (Fruit) |
+| `ai-3d-overlay` *(legacy)* | hậu kỳ clip 3D do Gemini/Veo | Veo, Gemini, 3D Pixar, nối clip | 16:9 | (Overlay) |
 
 Quy tắc ánh xạ và kết hợp: xem `SKILL.md` mục "Chọn preset".
 
 ---
 
 ## #1 `educational-clean`
+> Khác `educational-classic` (mục Legacy): `educational-clean` là giao diện tối giản nền trắng, Times New Roman, do lõi `build_timing.py` tự sinh thời gian; còn `educational-classic` là giao diện giấy cắt + Playfair Display của skill cũ.
 - **Bảng màu:** nền `#FFFFFF`; mực `#111827`; phụ `#4B5563`; nhấn xanh `#1D4ED8`; kẻ `#E5E7EB`; highlight đỏ `#EF4444`; phụ đề nền `rgba(17,24,39,.82)`, từ đã đọc `#FDE047`.
 - **Font:** **Times New Roman** (stack `Times New Roman, Times, Tinos, Liberation Serif`), đủ dấu Việt. Tiêu đề 84px bold (9:16: 76), bullet 46px, chip bước 36px in hoa.
 - **Bố cục/vùng an toàn:** 16:9 — cột trái 44% (chip bước → tiêu đề → bullet), cột phải ảnh chụp màn hình; 9:16 — tiêu đề → ảnh → bullet dọc, đáy ở `h−560` (trên dải phụ đề). Đường kẻ mảnh phía trên.
@@ -157,7 +160,8 @@ Mỗi nút ≤ 3 từ (dài hơn sẽ tràn khoanh); ≥ 3 và ≤ 6 nhánh.
 
 ---
 
-## Legacy
+## Legacy (gộp từ skill `tao-video-giao-duc`)
+- **`educational-classic`** — giữ nguyên 100% video hướng dẫn cũ: composition `TutorialV2` (`src/legacy/TutorialV2.tsx` + `tutorialShots.ts`; dữ liệu `examples/tutorial-vi/`). Bảng màu `#0F172A/#0284C7/#2563EB/#F59E0B/#F0F9FF` trên nền kraft `#EBD3A4`; Playfair Display 700 (tiêu đề) + Be Vietnam Pro; bố cục tiêu đề căn phải trên nền gradient, nhân vật bên trái; khung ảnh chụp màn hình viền vàng 7px tâm (960,450) `contain`; giấy ghi chú 3 màu trên bảng lie; thẻ từ khoá; karaoke gạch chân. Đặc tả đầy đủ, lệnh chạy, quy tắc ảnh chụp: `references/paper-craft.md`. Chuẩn bị: `scripts/enable_tutorial_vi.sh`.
 - `paper-craft` (giấy cắt, hội thoại 2 người, từ vựng): `src/legacy/Fruit.tsx` + `scripts/gen_voice.py` + `fruit_data.json`; 8 nhân vật (`npx remotion still src/index.ts Cast out/cast.png`). Chỉ 16:9.
 - `ai-3d-overlay` (hậu kỳ clip Gemini/Veo): `references/style-3d-ai.md`, composition `Overlay` + `overlay.json`.
 

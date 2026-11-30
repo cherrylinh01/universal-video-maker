@@ -1,10 +1,10 @@
 import React from 'react';
 import {AbsoluteFill, Audio, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
-import timing from '../scenes_timing.json';
-import words from '../words.json';
+import timing from '../../examples/tutorial-vi/scenes_timing.json';
+import words from '../../examples/tutorial-vi/words.json';
 import {C, FONT, SERIF, fontCss} from './theme';
 import {BgBack, BgFront, Grain, Leaf, PaperDefs, Person, Plant, Sun, P} from './paper';
-import {SHOTS, OVERLAYS, Shot, Title, ChipItem} from './shots';
+import {SHOTS, OVERLAYS, Shot, Title, ChipItem} from './tutorialShots';
 
 const FPS = 30;
 const WORD_SHIFT = 0.12; // WordBoundary đo trước ~0.12s so với âm thanh thực
@@ -212,6 +212,7 @@ const SceneV2: React.FC<{idx: number; frames: number}> = ({idx, frames}) => {
   );
 };
 
+export const TUTORIAL_FRAMES = timing.scenes.reduce((a, s) => a + s.frames, 0);
 export const V2: React.FC = () => {
   let start = 0;
   return (

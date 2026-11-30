@@ -102,8 +102,8 @@ Muốn render nhiều video từ 1 template: giữ mỗi video một thư mục 
 ## Kiểm tra bắt buộc
 1. `lint_visual.py` sạch. 2. Still + `debugSafe` (xem `visual-rules.md`). 3. Thời lượng ffprobe = `totalSec`. 4. LUFS ≈ −16 (`finish.sh`). 5. Kích thước 1920×1080 hoặc 1080×1920, 30 fps. 6. Nếu có thể, nghe lại giọng; nếu không, ghi rõ trong báo cáo.
 
-## paper-craft (legacy)
-Nhân vật giấy cắt (8 nhân vật), 2 người nói. Soạn `script.json` theo mô tả đầu `scripts/gen_voice.py` (khác định dạng `build_timing.py`), chạy `gen_voice.py script.json .` → `public/audio/fruit/*` + `fruit_data.json`; chỉnh `meta`, `cast`, `shots`; `npx remotion render src/index.ts Fruit out/raw.mp4`. Video hội thoại tiếng Anh 60–75 s thường ~25 cảnh; câu quá ngắn thì thêm phần từ vựng (`vocab`). Dữ liệu mẫu: `template/fruit_data.json`. Ví dụ hướng dẫn tiếng Việt có ảnh màn hình: `template/examples/tutorial-vi/`.
+## paper-craft & educational-classic (legacy)
+Quy trình đầy đủ từng bước, đặc tả giao diện và kiểm tra bắt buộc: **`paper-craft.md`** (gộp từ skill cũ `tao-video-giao-duc`). Composition: `Fruit` (hội thoại), `TutorialV2` (hướng dẫn + ảnh chụp màn hình), `Cast` (bảng nhân vật).
 
 ## ai-3d-overlay (legacy)
 `references/style-3d-ai.md`: người dùng tự tạo clip Veo/Gemini theo prompt, rồi `scripts/last_frame.sh`, `scripts/join_clips.sh`, `overlay.json` + `npx remotion render src/index.ts Overlay …`. Skill không tạo được clip AI và không hướng dẫn xoá watermark.
